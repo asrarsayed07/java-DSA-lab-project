@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Q3 {
-
     static class Node {
         int data;
         Node prev;
@@ -13,7 +12,6 @@ public class Q3 {
     }
 
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
 
         int n = sc.nextInt();
@@ -58,7 +56,6 @@ public class Q3 {
         current.next = newNode;
 
         current = head;
-
         while (current != null) {
             System.out.print(current.data + " ");
             current = current.next;
@@ -67,7 +64,6 @@ public class Q3 {
         System.out.println();
 
         current = tail;
-
         while (current != null) {
             System.out.print(current.data + " ");
             current = current.prev;
